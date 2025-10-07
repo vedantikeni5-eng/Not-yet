@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NotYet — Digital Marketing Lab</title>
+  <meta name="description" content="NotYet — practical projects, HubSpot Academy course notes, and a portfolio for aspiring digital marketers." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">notyet</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <h2>Digital Marketing — Learn, Practice, Launch</h2>
+      <p>NotYet is a hands-on place for learning HubSpot Academy courses (Social Media, Email, Inbound) and showcasing your projects.</p>
+      <a class="cta" href="#courses">Start with HubSpot</a>
+    </section>
+
+    <section id="courses" class="container cards">
+      <h3>Recommended Courses</h3>
+      <div class="card-grid">
+        <article class="card">
+          <h4>Social Media Marketing</h4>
+          <p>Notes, practical tasks, content templates and sample posts.</p>
+          <a class="btn" href="https://academy.hubspot.com/courses/social-media">Open HubSpot course</a>
+        </article>
+        <article class="card">
+          <h4>Email Marketing</h4>
+          <p>Templates, subject line tests, and simple automations to try.</p>
+          <a class="btn" href="https://academy.hubspot.com/courses/email-marketing">Open HubSpot course</a>
+        </article>
+        <article class="card">
+          <h4>Inbound Marketing</h4>
+          <p>Content strategy, buyer journeys and conversion tips.</p>
+          <a class="btn" href="https://academy.hubspot.com/courses/inbound">Open HubSpot course</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <h3>Practice Projects</h3>
+      <ul>
+        <li>Mock cafe: 5 Instagram posts + 2 blog posts (SEO basics)</li>
+        <li>Email drip for signups (welcome + 2 follow-ups)</li>
+        <li>Mini SEO audit: 3 quick wins for a local site</li>
+      </ul>
+      <p class="note">Add project examples and analytics screenshots here to build your portfolio.</p>
+    </section>
+
+    <section id="contact" class="container">
+      <h3>Contact</h3>
+      <p>Email: <strong>hello@notyet.example</strong> (replace with your real email)</p>
+      <p>LinkedIn: <strong>NotYet — Digital Marketing</strong></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> notyet — Built to learn HubSpot Academy courses.</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
